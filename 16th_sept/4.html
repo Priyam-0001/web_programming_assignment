@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Fibonacci Series</title>
+</head>
+<body>
+
+    <h2>First 20 Fibonacci Numbers</h2>
+
+    <script>
+        var n1 = 0, n2 = 1, next;
+        var count = 20;
+
+        document.write(n1 + "<br>");
+        document.write(n2 + "<br>");
+
+        for (var i = 3; i <= count; i++) {
+            next = n1 + n2;
+            document.write(next + "<br>");
+            n1 = n2;
+            n2 = next;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Variable Font Size using Media Queries</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Default font size (Desktop) */
+        h1 {
+            font-size: 36px;
+            color: darkblue;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        /* Tablet view */
+        @media screen and (max-width: 768px) {
+            h1 {
+                font-size: 28px;
+                color: darkgreen;
+            }
+            p {
+                font-size: 16px;
+            }
+        }
+
+        /* Mobile view */
+        @media screen and (max-width: 480px) {
+            h1 {
+                font-size: 22px;
+                color: darkred;
+            }
+            p {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Responsive Font Size</h1>
+    <p>
+        Resize the browser window to see the font size change
+        using CSS Media Queries.
+    </p>
+
+</body>
+</html>

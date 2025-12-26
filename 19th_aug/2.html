@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simple Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .calculator {
+            width: 300px;
+            border: 2px solid black;
+            padding: 15px;
+        }
+        input[type="text"] {
+            width: 90px;
+            margin: 5px;
+        }
+        button {
+            width: 40px;
+            margin: 5px;
+        }
+    </style>
+
+    <script>
+        function clearInputs() {
+            document.getElementById("t1").value = "";
+            document.getElementById("t2").value = "";
+        }
+    </script>
+</head>
+<body>
+
+    <h3>Simple Calculator</h3>
+
+    <div class="calculator">
+        <!-- Text boxes -->
+        <input type="text" id="t1" maxlength="10">
+        <input type="text" id="t2" maxlength="10"><br><br>
+
+        <!-- Non-modifiable text box -->
+        <input type="text" value="Result" readonly><br><br>
+
+        <!-- Buttons -->
+        <button onclick="clearInputs()">AC</button>
+        <button>+</button>
+        <button>-</button>
+        <button>*</button>
+        <button>/</button>
+    </div>
+
+</body>
+</html>

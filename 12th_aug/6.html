@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Table with Caption, Colspan and Rowspan</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 60%;
+            margin: 20px auto;
+        }
+        caption {
+            font-weight: bold;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <!-- Caption -->
+    <caption>Student Academic Record</caption>
+
+    <!-- Header row -->
+    <tr>
+        <th rowspan="2">Roll No</th>
+        <th rowspan="2">Name</th>
+        <th colspan="3">Marks</th>
+    </tr>
+
+    <!-- Sub-header for Marks -->
+    <tr>
+        <th>Maths</th>
+        <th>Science</th>
+        <th>Computer</th>
+    </tr>
+
+    <!-- Data rows -->
+    <tr>
+        <td>101</td>
+        <td>Amit</td>
+        <td>85</td>
+        <td>78</td>
+        <td>90</td>
+    </tr>
+
+    <tr>
+        <td>102</td>
+        <td>Neha</td>
+        <td colspan="2">88</td>
+        <td>92</td>
+    </tr>
+
+    <tr>
+        <td>103</td>
+        <td rowspan="2">Ravi</td>
+        <td>75</td>
+        <td>80</td>
+        <td>70</td>
+    </tr>
+
+    <tr>
+        <td>104</td>
+        <td>82</td>
+        <td>85</td>
+        <td>88</td>
+    </tr>
+
+</table>
+
+</body>
+</html>

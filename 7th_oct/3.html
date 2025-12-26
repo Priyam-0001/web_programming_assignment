@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>JavaScript Array Methods</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        p {
+            background-color: #f2f2f2;
+            padding: 8px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Demonstration of JavaScript Array Methods</h2>
+
+<script>
+    let arr1 = [10, 20, 30];
+    let arr2 = [40, 50];
+
+    document.write("<p><b>Original Array:</b> " + arr1 + "</p>");
+
+    // concat()
+    document.write("<p><b>concat():</b> " + arr1.concat(arr2) + "</p>");
+
+    // join()
+    document.write("<p><b>join():</b> " + arr1.join(" - ") + "</p>");
+
+    // indexOf()
+    document.write("<p><b>indexOf(20):</b> " + arr1.indexOf(20) + "</p>");
+
+    // sort()
+    let sortArr = [5, 100, 25, 10];
+    document.write("<p><b>sort():</b> " + sortArr.sort((a,b)=>a-b) + "</p>");
+
+    // push()
+    arr1.push(40);
+    document.write("<p><b>push(40):</b> " + arr1 + "</p>");
+
+    // pop()
+    arr1.pop();
+    document.write("<p><b>pop():</b> " + arr1 + "</p>");
+
+    // unshift()
+    arr1.unshift(5);
+    document.write("<p><b>unshift(5):</b> " + arr1 + "</p>");
+
+    // shift()
+    arr1.shift();
+    document.write("<p><b>shift():</b> " + arr1 + "</p>");
+
+    // find()
+    let found = arr1.find(x => x > 15);
+    document.write("<p><b>find(x &gt; 15):</b> " + found + "</p>");
+
+    // slice()
+    document.write("<p><b>slice(0,2):</b> " + arr1.slice(0,2) + "</p>");
+
+    // splice()
+    arr1.splice(1, 1, 99);
+    document.write("<p><b>splice(1,1,99):</b> " + arr1 + "</p>");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Animation using @keyframes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        /* Animated object */
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            position: relative;
+
+            /* Animation properties */
+            animation-name: moveBox;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+        /* Keyframes definition */
+        @keyframes moveBox {
+            0% {
+                left: 0px;
+                background-color: red;
+            }
+            50% {
+                left: 200px;
+                background-color: blue;
+            }
+            100% {
+                left: 400px;
+                background-color: green;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Animation using @keyframes</h2>
+    <p>The box moves and changes color using CSS animation.</p>
+
+    <div class="box"></div>
+
+</body>
+</html>

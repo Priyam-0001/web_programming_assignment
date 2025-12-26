@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>JavaScript Date Methods</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        p {
+            background-color: #f2f2f2;
+            padding: 8px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Demonstration of JavaScript Date Object Methods</h2>
+
+<script>
+    let today = new Date();
+
+    document.write("<p><b>Current Date:</b> " + today + "</p>");
+
+    document.write("<p><b>getTime():</b> " + today.getTime() + "</p>");
+    document.write("<p><b>getDate():</b> " + today.getDate() + "</p>");
+    document.write("<p><b>getMonth():</b> " + (today.getMonth() + 1) + "</p>");
+    document.write("<p><b>getFullYear():</b> " + today.getFullYear() + "</p>");
+    document.write("<p><b>getDay():</b> " + today.getDay() + "</p>");
+    document.write("<p><b>getHours():</b> " + today.getHours() + "</p>");
+    document.write("<p><b>getMinutes():</b> " + today.getMinutes() + "</p>");
+    document.write("<p><b>getSeconds():</b> " + today.getSeconds() + "</p>");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Transitions Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            background-color: steelblue;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+
+            /* Transition properties */
+            transition: 
+                background-color 0.5s ease,
+                transform 0.5s ease,
+                border-radius 0.5s ease;
+        }
+
+        /* Transition effect on hover */
+        .box:hover {
+            background-color: tomato;
+            transform: scale(1.2);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Transitions Demonstration</h2>
+    <p>Hover over the box to see the transition effect.</p>
+
+    <div class="box">
+        Hover Me
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>iFrame as Target of a Link</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        a {
+            display: block;
+            margin: 10px 0;
+            color: blue;
+            text-decoration: none;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Click a Link to Load Page in iFrame</h2>
+
+    <!-- Links -->
+    <a href="page1.html" target="contentFrame">Load Page 1</a>
+    <a href="page2.html" target="contentFrame">Load Page 2</a>
+
+    <!-- iFrame -->
+    <iframe name="contentFrame">
+        Your browser does not support iFrames.
+    </iframe>
+
+</body>
+</html>

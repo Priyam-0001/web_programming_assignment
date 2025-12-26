@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Card Form Validation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        form {
+            width: 300px;
+            border: 2px solid black;
+            padding: 20px;
+        }
+        label {
+            display: inline-block;
+            width: 120px;
+            margin-top: 10px;
+        }
+        input {
+            width: 150px;
+            padding: 4px;
+        }
+        .btn {
+            margin-top: 15px;
+            width: 100%;
+            padding: 6px;
+        }
+    </style>
+
+    <script>
+        function validateForm() {
+
+            let name = document.getElementById("name").value.trim();
+            let card = document.getElementById("card").value;
+            let month = document.getElementById("month").value;
+            let year = document.getElementById("year").value;
+
+            // Name validation
+            if (name === "") {
+                alert("Name field must not be blank");
+                return false;
+            }
+
+            // Card number validation (16 digits)
+            if (!/^\d{16}$/.test(card)) {
+                alert("Card number must contain exactly 16 digits");
+                return false;
+            }
+
+            // Month validation (1–12)
+            if (month < 1 || month > 12) {
+                alert("Expiry month must be between 1 and 12");
+                return false;
+            }
+
+            // Year validation (2 digits)
+            if (!/^\d{2}$/.test(year)) {
+                alert("Expiry year must be exactly 2 digits");
+                return false;
+            }
+
+            alert("Form submitted successfully!");
+            return true;
+        }
+    </script>
+</head>
+<body>
+
+    <h3>Credit / Debit Card Details</h3>
+
+    <form onsubmit="return validateForm()">
+
+        <label>Name:</label>
+        <input type="text" id="name"><br>
+
+        <label>Card Number:</label>
+        <input type="text" id="card"><br>
+
+        <label>Expiry Month:</label>
+        <input type="number" id="month"><br>
+
+        <label>Expiry Year:</label>
+        <input type="text" id="year"><br>
+
+        <input type="submit" value="Submit" class="btn">
+
+    </form>
+
+</body>
+</html>

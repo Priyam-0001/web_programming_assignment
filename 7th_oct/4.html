@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>JavaScript String Methods</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        p {
+            background-color: #f2f2f2;
+            padding: 8px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Demonstration of JavaScript String Methods</h2>
+
+<script>
+    let str1 = "  Hello JavaScript World  ";
+    let str2 = "Programming";
+
+    document.write("<p><b>Original String:</b> '" + str1 + "'</p>");
+
+    // charAt()
+    document.write("<p><b>charAt(2):</b> " + str1.charAt(2) + "</p>");
+
+    // indexOf()
+    document.write("<p><b>indexOf('JavaScript'):</b> " + str1.indexOf("JavaScript") + "</p>");
+
+    // concat()
+    document.write("<p><b>concat():</b> " + str1.concat(" - ", str2) + "</p>");
+
+    // match()
+    document.write("<p><b>match(/World/):</b> " + str1.match(/World/) + "</p>");
+
+    // replace()
+    document.write("<p><b>replace('World','Students'):</b> " + str1.replace("World", "Students") + "</p>");
+
+    // trim()
+    document.write("<p><b>trim():</b> '" + str1.trim() + "'</p>");
+</script>
+
+</body>
+</html>

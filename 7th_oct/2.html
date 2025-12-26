@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Numeric Sort</title>
+</head>
+<body>
+
+<h2>Numeric Sorting of an Array</h2>
+
+<script>
+    let numbers = [40, 5, 12, 100, 25, 8];
+
+    document.write("Original Array: " + numbers + "<br><br>");
+
+    numbers.sort(function(a, b) {
+        return a - b;
+    });
+
+    document.write("Sorted Array (Ascending): " + numbers);
+</script>
+
+</body>
+</html>

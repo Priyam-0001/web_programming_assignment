@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form Elements Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        fieldset {
+            width: 60%;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 align="center">HTML Form Elements Demo</h2>
+
+    <form>
+
+        <!-- Fieldset and Legend -->
+        <fieldset>
+            <legend>User Information</legend>
+
+            <!-- Date Input -->
+            <label>Date of Birth:</label>
+            <input type="date"><br><br>
+
+            <!-- File Input -->
+            <label>Upload Resume:</label>
+            <input type="file"><br><br>
+
+            <!-- Color Input -->
+            <label>Favorite Color:</label>
+            <input type="color"><br><br>
+
+            <!-- Datalist -->
+            <label>City:</label>
+            <input list="cities">
+            <datalist id="cities">
+                <option value="Delhi">
+                <option value="Mumbai">
+                <option value="Bangalore">
+                <option value="Chennai">
+                <option value="Kolkata">
+            </datalist><br><br>
+
+            <!-- Select with Optgroup -->
+            <label>Course:</label>
+            <select>
+                <optgroup label="Engineering">
+                    <option>Computer Science</option>
+                    <option>Mechanical</option>
+                    <option>Electrical</option>
+                </optgroup>
+                <optgroup label="Management">
+                    <option>MBA</option>
+                    <option>BBA</option>
+                </optgroup>
+            </select>
+
+        </fieldset>
+
+    </form>
+
+</body>
+</html>

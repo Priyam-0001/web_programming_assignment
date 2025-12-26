@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>User Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        form {
+            width: 300px;
+            border: 2px solid black;
+            padding: 20px;
+        }
+        label {
+            display: inline-block;
+            width: 140px;
+            margin-top: 10px;
+        }
+        input {
+            width: 140px;
+            padding: 4px;
+        }
+        .btn {
+            margin-top: 15px;
+            width: 100px;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h3>User Registration Form</h3>
+
+    <form>
+        <label for="userid">User ID:</label>
+        <input type="text" id="userid" name="userid"><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br>
+
+        <label for="repassword">Re-type Password:</label>
+        <input type="password" id="repassword" name="repassword"><br><br>
+
+        <input type="submit" value="Submit" class="btn">
+        <input type="reset" value="Reset" class="btn">
+    </form>
+
+</body>
+</html>

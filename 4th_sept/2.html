@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS 2-D Transforms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .box {
+            width: 120px;
+            height: 120px;
+            background-color: #4CAF50;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            transition: transform 0.5s;
+        }
+
+        /* Translate */
+        .translate:hover {
+            transform: translate(20px, 20px);
+        }
+
+        /* Rotate */
+        .rotate:hover {
+            transform: rotate(45deg);
+        }
+
+        /* Scale */
+        .scale:hover {
+            transform: scale(1.3);
+        }
+
+        /* Skew */
+        .skew:hover {
+            transform: skew(20deg, 10deg);
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS 2-D Transform Functions</h2>
+    <p>Hover over each box to see the transform effect.</p>
+
+    <div class="container">
+        <div class="box translate">Translate</div>
+        <div class="box rotate">Rotate</div>
+        <div class="box scale">Scale</div>
+        <div class="box skew">Skew</div>
+    </div>
+
+</body>
+</html>

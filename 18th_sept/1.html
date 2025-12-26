@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simple Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .calculator {
+            width: 260px;
+            border: 2px solid black;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        input[type="text"] {
+            width: 100px;
+            padding: 5px;
+            margin: 5px;
+            font-size: 16px;
+            text-align: right;
+        }
+
+        #result {
+            width: 215px;
+            background-color: #f0f0f0;
+        }
+
+        button {
+            width: 45px;
+            height: 35px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn-row {
+            text-align: center;
+        }
+    </style>
+
+    <script>
+        function calculate(op) {
+            let n1 = parseFloat(document.getElementById("num1").value);
+            let n2 = parseFloat(document.getElementById("num2").value);
+            let result;
+
+            if (isNaN(n1) || isNaN(n2)) {
+                alert("Please enter both numbers");
+                return;
+            }
+
+            switch (op) {
+                case '+': result = n1 + n2; break;
+                case '-': result = n1 - n2; break;
+                case '*': result = n1 * n2; break;
+                case '/':
+                    if (n2 === 0) {
+                        alert("Division by zero not allowed");
+                        return;
+                    }
+                    result = n1 / n2;
+                    break;
+            }
+
+            document.getElementById("result").value = result;
+        }
+
+        function clearAll() {
+            document.getElementById("num1").value = "";
+            document.getElementById("num2").value = "";
+            document.getElementById("result").value = "";
+        }
+    </script>
+</head>
+<body>
+
+    <h3>Simple Calculator</h3>
+
+    <div class="calculator">
+
+        <!-- Input fields -->
+        <input type="text" id="num1" maxlength="10">
+        <input type="text" id="num2" maxlength="10"><br>
+
+        <!-- Result field -->
+        <input type="text" id="result" readonly placeholder="Result"><br><br>
+
+        <!-- Buttons -->
+        <div class="btn-row">
+            <button onclick="calculate('+')">+</button>
+            <button onclick="calculate('-')">−</button>
+            <button onclick="calculate('*')">×</button>
+            <button onclick="calculate('/')">÷</button>
+            <button onclick="clearAll()">AC</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
